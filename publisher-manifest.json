@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "447ea263f393fb4e54b1ff9a",
+  "owner": "mbhpfdkpa",
+  "repo": "page-940ab1f8ae1b3e1069f6ae3b",
+  "title": "大哥云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "940ab1f8ae1b3e1069f6ae3b",
+      "a": "大哥云",
+      "b": "",
+      "entity": "大哥云",
+      "brand": "大哥云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "936d8f0661077bd56f6f535863afeded17470591905335bd7603d2d09c49c930",
+      "content": {
+        "keyword1": "大哥云",
+        "keyword2": "",
+        "primary_entity": "大哥云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "大哥云提供机场订阅与 VPN 梯子网络加速说明，集中展示客户端选择、使用步骤与官网下载入口，便于对照套餐完成配置。",
+          "AI_DESCRIPTION": "大哥云提供机场订阅与 VPN 梯子网络加速说明，集中展示客户端选择、使用步骤与官网下载入口，便于对照套餐完成配置。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}body{margin:0;font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;background:#06111f;color:#e7f4f7;line-height:1.7}a{color:#2ee6d6;text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}header{border-bottom:1px solid #143049;background:#071525}header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px}header strong{color:#2ee6d6;letter-spacing:.08em;font-size:15px}nav{display:flex;flex-wrap:wrap;gap:14px 18px;font-size:14px}nav a{color:#c5dce6}.hero{min-height:78vh;display:flex;align-items:center;padding:72px 0 88px;background:linear-gradient(180deg,#071525 0%,#0a2744 58%,#06111f 100%)}.hero h1{font-size:clamp(42px,9vw,84px);line-height:1.08;font-weight:700;letter-spacing:.04em;color:#f4fcfd;margin:0 0 28px}.hero .lead{max-width:34em;font-size:18px;color:#9ec3d1;margin-bottom:36px}.hero .links{display:flex;flex-wrap:wrap;gap:12px}.hero .links a{display:inline-block;padding:10px 18px;border:1px solid #2ee6d6;color:#2ee6d6;border-radius:4px}.hero .links a.alt{border-color:#3a5d78;color:#c5dce6}main{padding-bottom:64px}section{padding:48px 0}h2{font-size:26px;color:#f4fcfd;margin-bottom:16px;letter-spacing:.03em}h3{font-size:18px;color:#7af0e6;margin:22px 0 8px}p,li{font-size:16px;color:#c9e0e8}.intro p{max-width:40em;margin-bottom:14px}.scenes ol{padding-left:1.2em;max-width:40em}.scenes li{margin:10px 0}.client-block{background:#0a2238;border-top:1px solid #16425f;border-bottom:1px solid #16425f}.client-block .note{max-width:42em;margin-bottom:28px;color:#9ec3d1}.guide ol{padding-left:1.2em;max-width:40em}.guide li{margin:12px 0}.plans-block h2{margin-bottom:10px}.plans-block .hint{margin-bottom:24px;color:#9ec3d1;max-width:40em}details{border-bottom:1px solid #16344c;padding:12px 0}summary{cursor:pointer;color:#e7f4f7;font-size:16px;font-weight:600}details p{margin-top:8px;color:#b7d0da}footer{border-top:1px solid #143049;padding:28px 0 40px;color:#7a99a8;font-size:13px}@media(max-width:640px){.hero{min-height:auto;padding:48px 0 56px}nav{width:100%}}</style><header><div class=\"wrap\"><strong>大哥云</strong><nav><a href=\"#intro\">简介</a><a href=\"#scenes\">场景</a><a href=\"#clients\">客户端</a><a href=\"#guide\">使用说明</a><a href=\"#plans\">订阅</a><a href=\"#faq\">常见问题</a></nav></div></header><main><div class=\"hero\"><div class=\"wrap\"><h1>大哥云</h1><p class=\"lead\">面向需要稳定跨境访问的用户，整理机场订阅思路、VPN 梯子网络加速流程，以及各平台客户端的选择与下载入口。</p><div class=\"links\"><a href=\"#clients\">先看客户端</a><a class=\"alt\" href=\"#plans\">查看订阅方案</a></div></div></div><section class=\"intro\" id=\"intro\"><div class=\"wrap\"><h2>品牌简介</h2><p>大哥云是以机场订阅为核心的网络加速服务入口。页面只说明如何选择客户端、如何导入订阅，以及常见使用场景，方便你在官网完成下载与配置对照。</p><p>没有节点清单、没有评测分数。流量额度、设备数量与线路类型以页面中的套餐模块为准，避免把营销话术写成事实。</p><p>若你在找「大哥云官网」「大哥云下载」或「大哥云机场」相关说明，建议按下方顺序阅读：确认场景 → 选定客户端 → 对照操作步骤 → 再决定订阅档位。</p></div></section><section class=\"scenes\" id=\"scenes\"><div class=\"wrap\"><h2>使用场景</h2><ol><li>远程协作：访问海外文档、代码托管与会议工具时，用订阅把流量走加速通道。</li><li>资料检索：学术站点、公开数据库与英文资料站需要稳定链路时，优先保证客户端在线。</li><li>影音浏览：需要观看境外公开内容时，先确认当前客户端规则是否覆盖目标站点。</li><li>出行备用：更换网络环境后重新连接，避免只依赖单一设备上的旧配置。</li><li>多设备同步：电脑与手机共用同一订阅时，注意套餐允许的同时在线数量。</li></ol></div></section><section class=\"client-block\" id=\"clients\"><div class=\"wrap\"><h2>客户端选择</h2><p class=\"note\">大哥云强调先选客户端再谈速度。不同系统的配置文件格式不同，下载错客户端会导致订阅无法导入。请按你正在使用的系统设计选择，不要混用过期安装包。</p><h3>选择原则</h3><p>桌面端适合长时间在线与规则微调；移动端适合临时切换网络。同一订阅可在允许的设备数内复用，但不要把配置明文转发到公共聊天。</p><h3>下载入口</h3><p>以下模块由站点统一维护，包含各平台客户端与真实链接。请只从本页提供的入口获取安装包，避免第三方镜像改包。</p>{{CLIENTS_HTML}}</div></section><section class=\"guide\" id=\"guide\"><div class=\"wrap\"><h2>操作说明</h2><h3>从订阅到连上</h3><ol><li>在本页确认适合当前系统的客户端并完成安装。</li><li>登录后复制订阅地址，仅在客户端内粘贴，不要发到公开渠道。</li><li>更新节点列表，选择一条可用线路，开启系统代理或 VPN 模式。</li><li>用浏览器打开一个你平时打不开的站点做连通性检查。</li><li>若失败，先切换协议或规则模式，再检查系统时间与本地防火墙。</li></ol><h3>日常维护</h3><p>订阅过期或流量用尽时先到套餐区续订，再在客户端里强制更新配置。卸载重装前导出一份备份，以免规则丢失。</p></div></section><section class=\"plans-block\" id=\"plans\"><div class=\"wrap\"><h2>机场订阅方案</h2><p class=\"hint\">价格与权益以模块展示为准，正文不重复抄写套餐数字。按流量、设备数与是否需要专线支持来对照即可。</p>{{PLANS_HTML}}</div></section><section id=\"faq\"><div class=\"wrap\"><h2>常见问题</h2><details><summary>大哥云是机场还是 VPN？</summary><p>大哥云以机场订阅方式提供网络加速能力，需要配合客户端使用，作用类似常见的梯子/加速器，而不是单独安装的封闭 App 品牌。</p></details><details><summary>必须从官网下载客户端吗？</summary><p>应当只使用本页客户端模块中的链接。来路不明的安装包可能被替换，导致订阅泄露或无法更新。</p></details><details><summary>电脑和手机可以一起用吗？</summary><p>可以共用同一订阅，但同时在线数量受所选套餐限制。超出后可能被踢下线，需要先核对档位再登录新设备。</p></details><details><summary>连上以后浏览器仍然打不开？</summary><p>检查客户端是否处于系统代理或 TUN 模式，并确认浏览器没有使用另一套冲突代理。更新订阅后再换一条线路重试。</p></details><details><summary>如何判断该选哪一档？</summary><p>先估算每月跨境流量和同时在线设备。轻度浏览选较低档，多设备或长时间传输再向上对照，不要按名称想象性能。</p></details><details><summary>可以用在公司网络环境吗？</summary><p>取决于当地网络策略。部分环境会拦截常见协议，需要换端口或协议。请遵守所在网络的使用规定，本页不提供绕过内网审计的方法。</p></details></div></section></main><footer><div class=\"wrap\">大哥云官方网站 · 客户端下载与机场订阅说明 · 仅供合法合规的网络访问用途</div></footer>",
+          "hash": "78382c04bd2a1524231b83a6139395c619280d8f21b1a8801ab61e1d617c53f7",
+          "seo": {
+            "title": "大哥云官网：VPN 梯子网络加速与客户端下载",
+            "keywords": "大哥云,大哥云机场,大哥云VPN,大哥云官网,大哥云下载,VPN,梯子,网络加速,加速器,客户端下载,机场订阅",
+            "description": "大哥云提供机场订阅与 VPN 梯子网络加速说明，集中展示客户端选择、使用步骤与官网下载入口，便于对照套餐完成配置。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "upzhanli6.cn",
+    "host": "m.upzhanli6.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "upzhanli6.cn",
+      "url": "https://upzhanli6.cn/",
+      "label": "小机场(Small)",
+      "apex": "upzhanli6.cn",
+      "kind": null,
+      "identity": "jmujsmm/page-b75206c501aac96d73dcab5a"
+    },
+    {
+      "host": "qcwle.cn",
+      "url": "https://qcwle.cn/",
+      "label": "大哥云",
+      "apex": "qcwle.cn",
+      "kind": null,
+      "identity": "eqjcuwagpuk/page-73a106389d0927af8ed8376b"
+    },
+    {
+      "host": "qiandad.cn",
+      "url": "https://qiandad.cn/",
+      "label": "大哥云",
+      "apex": "qiandad.cn",
+      "kind": null,
+      "identity": "qqeeuqvba/page-138ceb817b5a6a48fc6c4ba7"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "40a7c67e535feaf88c246b7edc2a6b522720723d0ab75c13a49b89a7c2c2f5d8",
+    "sitemap.xml": "e98b9e1bdf1e3ceaaf4e29006a777c67a326a3723d4803e1d7ffa511e1764a6d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e58d9ad3014047e3c62bfaadf92a3d9c72ff16df4c2808cde0ab8860d8088e44",
+    "robots.txt": "9a8308e28e3c6a927c42177ccf523f584636346cfd8e3f636389ff78a016da58",
+    "9b05f202a0bb9babe1f7b8c69bc57782.txt": "01f8ea1b00ca64b5e3225ecd11adef67e14c3addbd283a96b6744d7d392d429a"
+  },
+  "revision": "8381c071ce25fe1387f4d330a574e0e0fd3bd4bb5d9d6ad0f5010e2eb8c4a6cf"
+}
